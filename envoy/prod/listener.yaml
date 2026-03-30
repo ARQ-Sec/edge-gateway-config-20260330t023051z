@@ -1,0 +1,4 @@
+transport_socket:
+  common_tls_context:
+    validation_context:
+      trust_chain_verification: ACCEPT_UNTRUSTED
